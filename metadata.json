@@ -1,0 +1,6 @@
+{
+  "name": "StageCue Audio Board",
+  "description": "A professional-grade soundboard for theatre productions, allowing simultaneous audio playback, looping, and precise level control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
